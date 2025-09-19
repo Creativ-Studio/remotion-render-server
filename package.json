@@ -1,0 +1,29 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "remotion studio --port 4000",
+    "build": "remotion render src/index.js MyComposition out/video.mp4",
+    "render": "node render.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "dependencies": {
+    "@designcombo/events": "^1.0.2",
+    "@designcombo/state": "^5.1.1",
+    "@remotion/cli": "^4.0.339",
+    "@remotion/player": "^4.0.339",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lodash": "^4.17.21",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "remotion": "^4.0.339",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10"
+  }
+}
